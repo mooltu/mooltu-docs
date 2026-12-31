@@ -1,0 +1,178 @@
+[
+  {
+    "service": "Gmail",
+    "applies_to": "Personal account, all attachments in one message",
+    "limit": "25 MB",
+    "aim_for": "18 MB",
+    "source": "https://support.google.com/mail/answer/6584?hl=en",
+    "checked": "2026-12-29"
+  },
+  {
+    "service": "Gmail for work or school",
+    "applies_to": "Business, Education, Enterprise Standard",
+    "limit": "25 MB",
+    "aim_for": "18 MB",
+    "source": "https://knowledge.workspace.google.com/admin/gmail/gmail-sending-limits-in-google-workspace?hl=en",
+    "checked": "2026-12-31"
+  },
+  {
+    "service": "Gmail for work or school",
+    "applies_to": "Enterprise Plus, in a browser only",
+    "limit": "50 MB",
+    "aim_for": "about a third under the limit",
+    "source": "https://knowledge.workspace.google.com/admin/gmail/gmail-sending-limits-in-google-workspace?hl=en",
+    "checked": "2026-12-31"
+  },
+  {
+    "service": "Outlook.com",
+    "applies_to": "One attachment (see the next row)",
+    "limit": "25 MB",
+    "aim_for": "14 MB",
+    "source": "https://support.microsoft.com/en-us/outlook/sending-limits-in-outlook-com",
+    "checked": "2026-12-29"
+  },
+  {
+    "service": "Outlook.com",
+    "applies_to": "Whole message, according to another Microsoft page",
+    "limit": "20 MB",
+    "aim_for": "14 MB",
+    "source": "https://support.microsoft.com/en-us/outlook/reduce-attachment-size-to-send-large-files-with-outlook",
+    "checked": "2026-12-30"
+  },
+  {
+    "service": "Outlook for work or school",
+    "applies_to": "Whole message, default; an administrator can change it",
+    "limit": "35 MB",
+    "aim_for": "about a third under the limit",
+    "source": "https://learn.microsoft.com/en-us/office365/servicedescriptions/exchange-online-service-description/exchange-online-limits",
+    "checked": "2026-12-31"
+  },
+  {
+    "service": "Outlook for work or school",
+    "applies_to": "Most an administrator can allow",
+    "limit": "150 MB",
+    "aim_for": "ask your IT team for your limit",
+    "source": "https://learn.microsoft.com/en-us/office365/servicedescriptions/exchange-online-service-description/exchange-online-limits",
+    "checked": "2026-12-31"
+  },
+  {
+    "service": "OneDrive link from Outlook.com",
+    "applies_to": "One shared file",
+    "limit": "2 GB",
+    "aim_for": "just under the limit",
+    "source": "https://support.microsoft.com/office/sending-limits-in-outlook-com-279ee200-594c-40f0-9ec8-bb6af7735c2e",
+    "checked": "2026-12-31"
+  },
+  {
+    "service": "Yahoo Mail",
+    "applies_to": "Whole message with attachments",
+    "limit": "25 MB",
+    "aim_for": "18 MB",
+    "source": "https://help.yahoo.com/kb/SLN5673.html",
+    "checked": "2026-12-29"
+  },
+  {
+    "service": "iCloud Mail",
+    "applies_to": "Message without Mail Drop",
+    "limit": "20 MB",
+    "aim_for": "14 MB",
+    "source": "https://support.apple.com/en-us/102198",
+    "checked": "2026-12-29"
+  },
+  {
+    "service": "iCloud Mail with Mail Drop",
+    "applies_to": "Large attachments; recipients have 30 days to download",
+    "limit": "5 GB",
+    "aim_for": "just under the limit",
+    "source": "https://support.apple.com/en-us/102198",
+    "checked": "2026-12-29"
+  },
+  {
+    "service": "WhatsApp",
+    "applies_to": "Video on a faster connection",
+    "limit": "100 MB",
+    "aim_for": "just under the limit",
+    "source": "https://faq.whatsapp.com/453914586839706/",
+    "checked": "2026-12-31"
+  },
+  {
+    "service": "WhatsApp",
+    "applies_to": "Video on a slower connection",
+    "limit": "64 MB",
+    "aim_for": "just under the limit",
+    "source": "https://faq.whatsapp.com/453914586839706/",
+    "checked": "2026-12-31"
+  },
+  {
+    "service": "WhatsApp",
+    "applies_to": "File sent as a document",
+    "limit": "2 GB",
+    "aim_for": "just under the limit",
+    "source": "https://faq.whatsapp.com/453914586839706/",
+    "checked": "2026-12-31"
+  },
+  {
+    "service": "Slack",
+    "applies_to": "One file",
+    "limit": "1 GB",
+    "aim_for": "just under the limit",
+    "source": "https://slack.com/help/articles/201330736-Add-files-to-Slack",
+    "checked": "2026-12-30"
+  },
+  {
+    "service": "Discord",
+    "applies_to": "One file, without Nitro",
+    "limit": "20 MB",
+    "aim_for": "just under the limit",
+    "source": "https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ",
+    "checked": "2026-12-29"
+  },
+  {
+    "service": "Discord Nitro Basic",
+    "applies_to": "One file",
+    "limit": "50 MB",
+    "aim_for": "just under the limit",
+    "source": "https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ",
+    "checked": "2026-12-29"
+  },
+  {
+    "service": "Discord Nitro",
+    "applies_to": "One file",
+    "limit": "1 GB",
+    "aim_for": "just under the limit",
+    "source": "https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ",
+    "checked": "2026-12-29"
+  },
+  {
+    "service": "LinkedIn",
+    "applies_to": "One video (from a computer, up to 15 minutes)",
+    "limit": "5 GB",
+    "aim_for": "just under the limit",
+    "source": "https://www.linkedin.com/help/linkedin/answer/a548372",
+    "checked": "2026-12-30"
+  },
+  {
+    "service": "Canvas",
+    "applies_to": "One uploaded file",
+    "limit": "5 GB",
+    "aim_for": "just under the limit",
+    "source": "https://community.canvaslms.com/t5/Canvas-Resource-Documents/Canvas-File-Quotas/ta-p/387061",
+    "checked": "2026-12-31"
+  },
+  {
+    "service": "Claude",
+    "applies_to": "One file in a chat",
+    "limit": "500 MB",
+    "aim_for": "just under the limit",
+    "source": "https://support.claude.com/en/articles/8241126-uploading-files",
+    "checked": "2026-12-31"
+  },
+  {
+    "service": "Claude",
+    "applies_to": "One file in a classic project",
+    "limit": "30 MB",
+    "aim_for": "just under the limit",
+    "source": "https://support.claude.com/en/articles/8241126-uploading-files",
+    "checked": "2026-12-31"
+  }
+]
