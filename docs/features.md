@@ -46,9 +46,9 @@ With files chosen, the list shows the tools that work with all of them.
 
 ## Compress PDF
 
-**How to use it.** Select a PDF, choose "Compress PDF", then a level or a size in MB. The copy gets `-small` in its name. The copy keeps pages, text, pictures, links, outline, form fields and annotations, or it is not saved.
+**How to use it.** Select a PDF, choose "Compress PDF", then a level or a size in MB. The copy gets `-small` in its name. It is saved next to the original.
 
-**Limits.** Signed or password protected PDFs are refused, and so are PDFs with attachments or layers. Pictures can lose detail. The copy can lose accessibility tags, the document language or page numbering, and you get a warning. Some files cannot reach the size you ask for, and then nothing is saved.
+**Limits.** Signed or password protected PDFs are refused, and so are PDFs with attachments or layers. Pictures can lose detail. The copy can lose accessibility tags, the document language or page numbering, and you get a warning. Check the copy before you send it. Some files cannot reach the size you ask for, and then nothing is saved.
 
 ## Compress video
 
@@ -102,7 +102,7 @@ With files chosen, the list shows the tools that work with all of them.
 
 ## More
 
-[Privacy and security](privacy-and-security.md) · [How to do common tasks](mac-how-to.md) · [Back to the start](../README.md)
+[Which app to use](choose-a-tool.md) · [Privacy and security](privacy-and-security.md) · [How to do common tasks](mac-how-to.md) · [Back to the start](../README.md)
 
 ## Useful links
 

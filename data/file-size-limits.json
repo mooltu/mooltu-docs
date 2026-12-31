@@ -121,7 +121,7 @@
   },
   {
     "service": "Discord",
-    "applies_to": "One file, without Nitro",
+    "applies_to": "One file, without Nitro; Discord is testing other limits, so trust the one shown when you upload",
     "limit": "20 MB",
     "aim_for": "just under the limit",
     "source": "https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ",
@@ -161,7 +161,7 @@
   },
   {
     "service": "Claude",
-    "applies_to": "One file in a chat",
+    "applies_to": "One file in a chat; some Enterprise accounts have a lower limit",
     "limit": "500 MB",
     "aim_for": "just under the limit",
     "source": "https://support.claude.com/en/articles/8241126-uploading-files",

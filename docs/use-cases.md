@@ -6,15 +6,15 @@ Mooltu helps when a file is not ready to send: it is too large, in the wrong for
 
 **In the way:** the form has a limit in MB, and you cannot tell the size until you have saved a new copy.
 **Steps:** select the PDF, choose "Compress PDF", choose another size, turn on the size limit and type the number.
-**Result:** a smaller copy next to the original. Our generated 3 page test PDF went from 12.6 MB to 0.81 MB with a 1 MB limit.
-**Limit:** signed and password protected files are refused, and some files cannot get small enough. Your PDF may shrink far less than our test file.
+**Result:** a smaller copy next to the original.
+**Limit:** signed and password protected files are refused, and some files cannot get small enough. Check that the copy is still easy to read.
 More: [compress a PDF on a Mac](https://mooltu.com/compress-pdf-mac/)
 
 ## My video is too big to attach to an email
 
 **In the way:** you do not know which resolution will give a file small enough.
 **Steps:** select the video, choose "Compress video", then pick the email size or type your own limit.
-**Result:** an MP4 next to the original. Our generated 60 second screen video, 1920 × 1080, went from 46.2 MB to 19.2 MB with a 20 MB limit.
+**Result:** an MP4 next to the original, if it can meet the limit.
 **Limit:** the picture can lose detail, and a long video may not fit at all. A link is then the better way.
 More: [send a large video by email](https://mooltu.com/send-large-video-by-email-mac/)
 
@@ -22,7 +22,7 @@ More: [send a large video by email](https://mooltu.com/send-large-video-by-email
 
 **In the way:** typing the steps takes long, and a shaky pointer is hard to follow.
 **Steps:** choose "Record screen", pick a window or area, turn on the microphone, click the menu bar icon to stop, then trim the ends.
-**Result:** an MP4 with your voice, the Mac's sound if you want it, and a smooth pointer. A generated 60 second test recording exported at 1080p was 19.8 MB.
+**Result:** an MP4 with your voice, the Mac's sound if you want it, and a smooth pointer.
 **Limit:** no camera, no pause button and no link to share. You send the file yourself.
 More: [record the screen with sound](https://mooltu.com/screen-record-mac-with-audio/)
 
@@ -31,7 +31,7 @@ More: [record the screen with sound](https://mooltu.com/screen-record-mac-with-a
 **In the way:** the photos are HEIC and the site asks for JPG.
 **Steps:** select the photos, choose "Convert to JPG".
 **Result:** JPG copies next to the originals.
-**Limit:** a JPG often takes more space. Our generated 4032 × 3024 test picture went from 4.4 MB as HEIC to 5.6 MB as JPG. The location stays in the copy unless you remove it.
+**Limit:** a JPG often takes more space. The location stays in the copy unless you remove it.
 More: [HEIC to JPG](https://mooltu.com/heic-to-jpg-mac/)
 
 ## I have to send several PDFs as one file

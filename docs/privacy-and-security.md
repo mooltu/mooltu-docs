@@ -55,7 +55,7 @@ What Mooltu itself puts on the clipboard is marked for this Mac only, so it is n
 - The original file is not changed, and results are written as new files.
 - Screen recording keeps only what is inside the area you picked. The path of the pointer outside it is not stored.
 - Recording folders can be read only by your user account and are left out of backups. They stay until you move them to the Trash.
-- Blur in the screenshot editor does not use the pixels under it, so the hidden text is not in the finished picture. The clipboard history entry for that screenshot is replaced too. A copy you saved or pasted before blurring stays as it was.
+- When you hide an area in a Mooltu screenshot, the finished image replaces the covered area. The clipboard history entry for that screenshot is replaced too. Copies you saved or shared earlier stay unchanged.
 - The app's entries in the system log contain no file names, paths or text.
 
 ## What is not true yet

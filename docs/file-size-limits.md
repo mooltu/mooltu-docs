@@ -19,12 +19,12 @@ Limits as published by each service. "Aim for" is a size that leaves some room. 
 | WhatsApp | Video on a slower connection | 64 MB | just under the limit | [source](https://faq.whatsapp.com/453914586839706/) | 2026-12-31 |
 | WhatsApp | File sent as a document | 2 GB | just under the limit | [source](https://faq.whatsapp.com/453914586839706/) | 2026-12-31 |
 | Slack | One file | 1 GB | just under the limit | [source](https://slack.com/help/articles/201330736-Add-files-to-Slack) | 2026-12-30 |
-| Discord | One file, without Nitro | 20 MB | just under the limit | [source](https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ) | 2026-12-29 |
+| Discord | One file, without Nitro; Discord is testing other limits, so trust the one shown when you upload | 20 MB | just under the limit | [source](https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ) | 2026-12-29 |
 | Discord Nitro Basic | One file | 50 MB | just under the limit | [source](https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ) | 2026-12-29 |
 | Discord Nitro | One file | 1 GB | just under the limit | [source](https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ) | 2026-12-29 |
 | LinkedIn | One video (from a computer, up to 15 minutes) | 5 GB | just under the limit | [source](https://www.linkedin.com/help/linkedin/answer/a548372) | 2026-12-30 |
 | Canvas | One uploaded file | 5 GB | just under the limit | [source](https://community.canvaslms.com/t5/Canvas-Resource-Documents/Canvas-File-Quotas/ta-p/387061) | 2026-12-31 |
-| Claude | One file in a chat | 500 MB | just under the limit | [source](https://support.claude.com/en/articles/8241126-uploading-files) | 2026-12-31 |
+| Claude | One file in a chat; some Enterprise accounts have a lower limit | 500 MB | just under the limit | [source](https://support.claude.com/en/articles/8241126-uploading-files) | 2026-12-31 |
 | Claude | One file in a classic project | 30 MB | just under the limit | [source](https://support.claude.com/en/articles/8241126-uploading-files) | 2026-12-31 |
 
 The same rows as data: [file-size-limits.json](../data/file-size-limits.json).

@@ -1,12 +1,21 @@
-# Mooltu
+# Mooltu: screenshots, screen recording and file compression for Mac
 
-Mooltu is a paid menu bar app for macOS. It helps you get screenshots, screen recordings, videos, photos and PDFs ready to send. Open a menu at your pointer, pick the job, and the new file appears next to the original.
+Mooltu is a Mac menu bar app for people who often explain things on screen or send files that are too large.
 
-## Status
+Take a screenshot, add arrows or hide private details, and paste it into a message. Record a demo with sound, or set a size limit in MB for a video or PDF. Your original files stay unchanged.
 
-- **Not released yet.** You cannot download it today.
-- Join the waiting list at [mooltu.com](https://mooltu.com/) to get an email when it is ready.
-- Mooltu is closed source. This repository has **no code**, only documentation.
+**Mooltu is not released yet.** [Join the waiting list at mooltu.com](https://mooltu.com/).
+
+Requires macOS 15 or later. Mooltu is a paid, closed source app that you can try before you buy. This repository contains documentation and a table of file size limits.
+
+## Start here
+
+- [Which Mac app should I use?](docs/choose-a-tool.md): free Mac tools, dedicated apps and where Mooltu fits
+- [Answers to common Mac questions](docs/answers.md): a short answer and a link for every guide on our site
+- [How to do common tasks on a Mac](docs/mac-how-to.md): step-by-step instructions
+- [What Mooltu can do](docs/features.md): features and limits
+- [Privacy and permissions](docs/privacy-and-security.md): what happens to your files and clipboard
+- [Pricing and terms](https://mooltu.com/pricing/)
 
 ## What it can do
 
@@ -16,7 +25,7 @@ Mooltu is a paid menu bar app for macOS. It helps you get screenshots, screen re
 | Take a screenshot | Arrows, numbered steps and blur | |
 | Screenshot to clipboard | Already compressed | |
 | Record the screen | Mac sound and microphone, smooth pointer, MP4 | [Recording](https://mooltu.com/screen-record-mac-with-audio/) |
-| Make a video small enough to send | You can set a limit in MB | [Video](https://mooltu.com/compress-video-mac/) |
+| Compress a video | You can set a limit in MB | [Video](https://mooltu.com/compress-video-mac/) |
 | Make a PDF smaller | You can set a limit in MB | [PDF](https://mooltu.com/compress-pdf-mac/) |
 | Work with PDF pages | Merge, split, delete, PDF to JPG and back | [Combine PDFs](https://mooltu.com/combine-pdf-mac/) |
 | Convert, resize and compress photos | HEIC, PNG and WebP to JPG | [HEIC to JPG](https://mooltu.com/heic-to-jpg-mac/) |
@@ -31,7 +40,7 @@ Mooltu is a paid menu bar app for macOS. It helps you get screenshots, screen re
 ## How it works
 
 - You open a menu at your pointer and pick the job.
-- The work is done on your Mac, with Apple's own frameworks.
+- Mooltu processes your files on your Mac.
 - A file tool saves its result next to the original, under a new name.
 - The original file is not changed, and an existing file is not overwritten.
 - You see the size before and after.
@@ -43,22 +52,15 @@ The file tools run on your Mac. Your files and clipboard are not uploaded to us,
 
 ## Is it for you?
 
-**Mooltu fits** if you do several of these jobs and want one menu for them, often have a size limit to meet, want the original left as it was and would rather pay once.
+**Mooltu fits** if you do several of these jobs and want one menu for them, often have a size limit to meet and want the original left as it was.
 
 **The free tools of macOS are enough** if you take a screenshot now and then, make one PDF smaller with no fixed limit, join a few PDFs in Finder or record a short clip with Shift-Command-5. [How to do that](docs/mac-how-to.md)
 
 [Ten typical cases](docs/use-cases.md)
 
-## One price
+## Trial, price and terms
 
-At launch:
-
-- $49 once, or $6.99 a month.
-- One license works on 3 Macs.
-- 7-day free trial, no card needed.
-- 14-day refund.
-
-Details: [pricing](https://mooltu.com/pricing/) and [refund terms](https://mooltu.com/refund/).
+You can try Mooltu before you buy. The site always has the current terms: [price and trial](https://mooltu.com/pricing/), [refunds](https://mooltu.com/refund/).
 
 ## What it does not do
 
@@ -67,7 +69,7 @@ Details: [pricing](https://mooltu.com/pricing/) and [refund terms](https://moolt
 - No editing of PDF text, and no signing of PDFs.
 - It does not compress PDFs that are signed or password protected.
 - It does not send, upload or share files by link for you.
-- It does not keep a MacBook awake with the lid closed and no external display.
+- The Keep awake timer does not prevent sleep when you close the lid.
 - No version for Windows, iPhone or iPad.
 
 ## Requirements
@@ -80,6 +82,8 @@ Missing something? Open an [Issue](../../issues) and describe the task you want 
 
 ## Documentation
 
+- [Which app to use for each task](docs/choose-a-tool.md)
+- [Answers with links to full guides](docs/answers.md)
 - [Use cases](docs/use-cases.md): typical situations, step by step
 - [Features](docs/features.md): what you can do and the limits
 - [Privacy and security](docs/privacy-and-security.md)
