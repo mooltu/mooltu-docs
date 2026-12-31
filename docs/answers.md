@@ -79,20 +79,20 @@ All limits with their sources: [file size limits](file-size-limits.md).
 
 ## Compare Mooltu with other apps
 
-These pages are ours, and each one says when the other app is the better choice. See also [which app to use for each task](choose-a-tool.md).
+These pages are ours. See also [which app to use for each task](choose-a-tool.md).
 
 - **[CleanShot X](https://mooltu.com/compare/cleanshot-x/)** Consider Mooltu if a screenshot is only the first step and files come next.
-- **[Shottr](https://mooltu.com/compare/shottr/)** Stay with Shottr if screenshots are all you need.
-- **[Snagit](https://mooltu.com/compare/snagit/)** Mooltu is for ordinary screenshots with arrows and steps. Snagit suits long guides and scrolling capture.
-- **[Screen Studio](https://mooltu.com/compare/screen-studio/)** Both make clear demos with a smooth pointer. The page shows what each one leaves out.
-- **[Loom](https://mooltu.com/compare/loom/)** Mooltu gives you a file on your Mac. Loom gives you a link, comments and viewers.
+- **[Shottr](https://mooltu.com/compare/shottr/)** Consider Mooltu if you also record your screen and make PDFs, videos and photos smaller.
+- **[Snagit](https://mooltu.com/compare/snagit/)** Consider Mooltu for everyday screenshots with arrows and numbered steps.
+- **[Screen Studio](https://mooltu.com/compare/screen-studio/)** Both make clear demos with a smooth pointer. The page compares them.
+- **[Loom](https://mooltu.com/compare/loom/)** Mooltu gives you a file on your Mac. Loom gives you a page with a link.
 - **[HandBrake](https://mooltu.com/compare/handbrake/)** In Mooltu you type a limit in MB. HandBrake is free and gives you control over the settings.
 - **[Adobe Acrobat](https://mooltu.com/compare/acrobat/)** For merging, splitting and shrinking, Preview may already be enough. Mooltu adds a size limit in MB.
-- **[iLovePDF](https://mooltu.com/compare/ilovepdf/)** Preview and Finder combine and compress PDFs without uploads. Keep iLovePDF for Word and Excel files.
+- **[iLovePDF](https://mooltu.com/compare/ilovepdf/)** Preview and Finder combine and compress PDFs without uploads. Mooltu adds a size limit in MB.
 - **[Smallpdf](https://mooltu.com/compare/smallpdf/)** What its own pages say about your files, and how to do the job on your Mac.
 - **[CloudConvert](https://mooltu.com/compare/cloudconvert/)** What its own pages say about storing files, and when an online converter is still the right tool.
-- **[Maccy](https://mooltu.com/compare/maccy/)** If you only want clipboard history, Maccy is free, open source and good at it.
-- **[Deft](https://mooltu.com/compare/deft/)** Mooltu has a smaller set of tools: files, screenshots and screen recording.
+- **[Maccy](https://mooltu.com/compare/maccy/)** Maccy is a free clipboard history. In Mooltu the history sits next to screenshots and file tools.
+- **[Deft](https://mooltu.com/compare/deft/)** Mooltu is built around files, screenshots and screen recording.
 - **[Droppy](https://mooltu.com/compare/droppy/)** Droppy keeps files, music and widgets at the top of the screen. Mooltu gets a file ready to send.
 - **[Supercharge](https://mooltu.com/compare/supercharge/)** Supercharge improves Finder, windows and the Dock. Mooltu works on your files.
 

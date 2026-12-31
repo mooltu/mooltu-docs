@@ -7,7 +7,7 @@ Mooltu helps when a file is not ready to send: it is too large, in the wrong for
 **In the way:** the form has a limit in MB, and you cannot tell the size until you have saved a new copy.
 **Steps:** select the PDF, choose "Compress PDF", choose another size, turn on the size limit and type the number.
 **Result:** a smaller copy next to the original.
-**Limit:** signed and password protected files are refused, and some files cannot get small enough. Check that the copy is still easy to read.
+**Limit:** some files cannot get small enough. Check that the copy is still easy to read.
 More: [compress a PDF on a Mac](https://mooltu.com/compress-pdf-mac/)
 
 ## My video is too big to attach to an email
@@ -23,7 +23,7 @@ More: [send a large video by email](https://mooltu.com/send-large-video-by-email
 **In the way:** typing the steps takes long, and a shaky pointer is hard to follow.
 **Steps:** choose "Record screen", pick a window or area, turn on the microphone, click the menu bar icon to stop, then trim the ends.
 **Result:** an MP4 with your voice, the Mac's sound if you want it, and a smooth pointer.
-**Limit:** no camera, no pause button and no link to share. You send the file yourself.
+**Limit:** you send the file yourself.
 More: [record the screen with sound](https://mooltu.com/screen-record-mac-with-audio/)
 
 ## A website will not take my iPhone photos
@@ -39,7 +39,7 @@ More: [HEIC to JPG](https://mooltu.com/heic-to-jpg-mac/)
 **In the way:** the pieces are separate and the order matters.
 **Steps:** select the files in the order you want, then choose "Merge PDFs".
 **Result:** one new PDF. The originals stay as they are.
-**Limit:** signed or password protected files are not merged. You cannot reorder single pages afterwards in Mooltu.
+**Limit:** check the order before you merge.
 More: [combine PDF files](https://mooltu.com/combine-pdf-mac/)
 
 ## My screenshot shows something private

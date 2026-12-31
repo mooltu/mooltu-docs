@@ -1,6 +1,6 @@
 # What can Mooltu do?
 
-Mooltu is a Mac menu bar app for getting things ready to send. It takes and marks up screenshots, records the screen, makes PDFs, videos and photos smaller, edits PDF pages, keeps a clipboard history, keeps the Mac awake and opens Markdown files. It needs macOS 15 or later and is not released yet. This page lists each feature, how you use it and where it stops.
+Mooltu is a Mac menu bar app for getting things ready to send. It takes and marks up screenshots, records the screen, makes PDFs, videos and photos smaller, edits PDF pages, keeps a clipboard history, keeps the Mac awake and opens Markdown files. It needs macOS 15 or later and is not released yet. This page describes the app before its release, as of December 2026. The current list is on [mooltu.com](https://mooltu.com/).
 
 | Feature | In short |
 |---|---|
@@ -30,7 +30,7 @@ With files chosen, the list shows the tools that work with all of them.
 
 **How to use it.** Choose a screenshot action, then drag over an area or click a window. By default an editor opens with arrows, boxes, blur, numbered steps and text. Blur has three styles: frosted, pixels and a solid bar. You can put the picture on a background. The clipboard changes when you close the editor or press Command-C. A file is written only when you choose Save.
 
-**Limits.** No scrolling capture, no crop and no highlighter. The editor works on screenshots taken in Mooltu and does not open your own pictures.
+**Good to know.** The editor works on screenshots taken in Mooltu.
 
 ## Screenshot to clipboard
 
@@ -42,13 +42,13 @@ With files chosen, the list shows the tools that work with all of them.
 
 **How to use it.** Choose "Record screen", then an area, a window or a whole screen. Switch Mac sound and the microphone on or off. Click the menu bar icon to stop. In the preview you can trim the start and end, pick a pointer and its size, show a ring on each click and set a background. Save as MP4 at 1080p or at full size, up to 3840 pixels on the long side.
 
-**Limits.** No camera, no pause button, no cutting from the middle, no captions, no GIF and no link to share. A recording needs 2 GB of free disk space to start. It stops by itself if the Mac sleeps or the recorded window or display goes away. The raw recording stays on your Mac until you move it to the Trash.
+**Limits.** A recording needs 2 GB of free disk space to start. It stops by itself if the Mac sleeps or the recorded window or display goes away. The raw recording stays on your Mac until you move it to the Trash.
 
 ## Compress PDF
 
 **How to use it.** Select a PDF, choose "Compress PDF", then a level or a size in MB. The copy gets `-small` in its name. It is saved next to the original.
 
-**Limits.** Signed or password protected PDFs are refused, and so are PDFs with attachments or layers. Pictures can lose detail. The copy can lose accessibility tags, the document language or page numbering, and you get a warning. Check the copy before you send it. Some files cannot reach the size you ask for, and then nothing is saved.
+**Limits.** Some PDFs, such as signed ones, are left as they are. Pictures can lose detail. The copy can lose accessibility tags, the document language or page numbering, and you get a warning. Check the copy before you send it. Some files cannot reach the size you ask for, and then nothing is saved.
 
 ## Compress video
 
@@ -60,7 +60,7 @@ With files chosen, the list shows the tools that work with all of them.
 
 **How to use it.** Select files and pick an action. "Merge PDFs" joins them in the order you selected them. "Delete pages" takes a list such as `2, 4-6`. "Split PDF" writes single pages or ranges into a new folder. "PDF to JPG" saves one picture per page at 150 dpi. Selected images can be combined into one PDF.
 
-**Limits.** No reordering inside one file, no filling in forms, no editing of text and no Word export. Merge, split and delete refuse signed or password protected files.
+**Good to know.** Signed files are left as they are.
 
 ## Images
 

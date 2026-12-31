@@ -28,7 +28,7 @@ Mooltu can cover several everyday tasks if you often take screenshots, record yo
 
 For example, you can record a short demo, trim the ends and make a smaller copy for email. You can also combine PDFs and try to fit the result under an upload limit.
 
-If you need detailed video settings, scrolling screenshots or advanced PDF tools, a dedicated app may be a better fit.
+If you want to set every detail of one job by hand, a dedicated app may be a better fit.
 
 [Compare the options by task](choose-a-tool.md)
 

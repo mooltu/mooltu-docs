@@ -62,15 +62,13 @@ The file tools run on your Mac. Your files and clipboard are not uploaded to us,
 
 You can try Mooltu before you buy. The site always has the current terms: [price and trial](https://mooltu.com/pricing/), [refunds](https://mooltu.com/refund/).
 
-## What it does not do
+## Good to know
 
-- No camera and no pause button in screen recordings.
-- No scrolling screenshots.
-- No editing of PDF text, and no signing of PDFs.
-- It does not compress PDFs that are signed or password protected.
-- It does not send, upload or share files by link for you.
-- The Keep awake timer does not prevent sleep when you close the lid.
-- No version for Windows, iPhone or iPad.
+- Some files cannot reach the size you ask for. Mooltu tells you and saves no copy.
+- You send the files yourself: Mooltu does not upload or share them for you.
+- Mooltu is made only for Mac.
+
+These pages describe the app before its release, as of December 2026. The current list of features is on [mooltu.com](https://mooltu.com/).
 
 ## Requirements
 

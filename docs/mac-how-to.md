@@ -6,7 +6,7 @@ You can do many common file tasks with the tools included with your Mac. This gu
 
 To make a PDF smaller on a Mac for free, open it in Preview, choose File > Export and pick the Reduce File Size Quartz filter. You cannot ask for a final size, and pictures may look worse. Work on a copy and check the pages afterwards, because the filter can also make some files larger.
 
-Mooltu can aim for a size in MB, when the PDF can get that small. It refuses signed and password protected files. [How to compress a PDF on a Mac](https://mooltu.com/compress-pdf-mac/)
+Mooltu can aim for a size in MB, when the PDF can get that small. [How to compress a PDF on a Mac](https://mooltu.com/compress-pdf-mac/)
 
 ## How do I compress a PDF to 1 MB on a Mac?
 
@@ -47,7 +47,7 @@ Mooltu merges the selected PDFs from its menu, and you can compress the result a
 
 To delete or move PDF pages on a Mac, open a duplicate of the file in Preview, turn on View > Thumbnails, then press Delete on a page or drag it to a new place. Make the duplicate first with File > Duplicate, because Preview saves changes on its own.
 
-Mooltu can delete pages by number or split a PDF, and leaves the original as it was. It does not reorder pages inside one file.
+Mooltu can delete pages by number or split a PDF, and leaves the original as it was.
 
 ## How do I split a PDF on a Mac?
 
