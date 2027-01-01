@@ -47,7 +47,7 @@ Mooltu merges the selected PDFs from its menu, and you can compress the result a
 
 To delete or move PDF pages on a Mac, open a duplicate of the file in Preview, turn on View > Thumbnails, then press Delete on a page or drag it to a new place. Make the duplicate first with File > Duplicate, because Preview saves changes on its own. To move a page to another PDF, drag its thumbnail from one document to the other. [Apple: add, delete or move PDF pages](https://support.apple.com/guide/preview/add-delete-or-move-pdf-pages-prvw11793/mac)
 
-Mooltu lets you [arrange all pages in one window](features.md#page-order) and save a copy.
+Mooltu lets you [arrange all pages in one window](features/pdf.md#reorder-pdf-pages) and save a copy.
 
 ## How do I split a PDF on a Mac?
 
@@ -103,7 +103,7 @@ To move the text of a PDF into Word for free, copy it from Preview.
 
 Check line breaks, tables and numbers after you paste. If the document is private, think before you upload it to a converter website.
 
-Mooltu [saves a simple PDF as a Word file](features.md#pdf-to-word) on your Mac.
+Mooltu [saves a simple PDF as a Word file](features/pdf.md#pdf-to-word) on your Mac.
 
 ## How do I sign a PDF on a Mac?
 
@@ -116,13 +116,13 @@ To sign a PDF for free, use Preview. ([Apple: fill out and sign PDF forms](https
 
 A picture of your signature is not a certificate signature. Ask the receiver what they accept.
 
-Mooltu can [fill flat forms and add a drawn signature](features.md#fill-and-sign) to a copy.
+Mooltu can [fill flat forms and add a drawn signature](features/pdf.md#fill-and-sign-a-pdf) to a copy.
 
 ## How do I add text to a PDF on a Mac?
 
 Duplicate the PDF, open the copy in Preview, show the Markup toolbar and add a text box, an arrow or a highlight. Preview does not edit the text that is already in a PDF. Saved notes can stay editable. To flatten them, choose File > Print and save as PDF. ([Apple: annotate a PDF](https://support.apple.com/guide/preview/annotate-a-pdf-prvw11580/mac))
 
-Mooltu adds [text, arrows, frames and highlights](features.md#text-and-notes) in its PDF window and saves a copy.
+Mooltu adds [text, arrows, frames and highlights](features/pdf.md#add-text-and-notes-to-a-pdf) in its PDF window and saves a copy.
 
 ## How do I black out text in a PDF on a Mac?
 
@@ -336,13 +336,13 @@ Mooltu lets you adjust the pointer size, show clicks and save the recording as a
 2. Put the window where you want your face.
 3. Press Shift-Command-5, choose a microphone under Options, and record an area that includes the camera window. ([Apple: record the screen](https://support.apple.com/en-us/102618))
 
-Mooltu puts [your camera inside the recording itself](features.md#camera-in-a-recording).
+Mooltu puts [your camera inside the recording itself](features/screen.md#screen-recording-with-your-camera).
 
 ## How do I pause a screen recording on a Mac?
 
 Apple's [screen recording guide](https://support.apple.com/en-us/102618) shows a Stop button and no pause. Record in parts instead, then join them in QuickTime Player: open the first part, choose View > Show Clips, then Edit > Add Clip to End. ([Apple: add a movie or clip](https://support.apple.com/guide/quicktime-player/add-a-movie-or-clip-qtp00386594f/mac))
 
-Mooltu can [pause and continue the same recording](features.md#pause-a-recording).
+Mooltu can [pause and continue the same recording](features/screen.md#pause-a-screen-recording).
 
 ## How do I keep notes near the camera while I talk?
 
@@ -350,7 +350,7 @@ Use Stickies as a simple teleprompter. Create a note with your text, choose Wind
 
 If you share your whole screen on a call, assume that others can see the note.
 
-Mooltu has a [teleprompter that scrolls at your speed](features.md#teleprompter).
+Mooltu has a [teleprompter that scrolls at your speed](features/screen.md#teleprompter).
 
 ## How do I take a screenshot and mark it up on a Mac?
 
@@ -370,7 +370,7 @@ In Mooltu, turn off "Open editor after capture" to put a compressed screenshot s
 
 The [Mac screenshot shortcuts](https://support.apple.com/en-us/102646) capture what is on the screen. To keep a whole web page, open it, choose File > Print and save it as a PDF. You get pages, not one tall picture. ([Apple: save a document as a PDF](https://support.apple.com/guide/mac-help/save-a-document-as-a-pdf-on-mac-mchlp1531/mac))
 
-Mooltu makes [one long picture of an area that you scroll](features.md#scrolling-screenshot), such as a chat or a table.
+Mooltu makes [one long picture of an area that you scroll](features/screen.md#scrolling-screenshot), such as a chat or a table.
 
 ## How do I hide private information in a screenshot before sharing it?
 
@@ -442,13 +442,13 @@ Start with the app's own setting. In Safari, choose Safari > Settings > Privacy 
 
 macOS also clears caches and logs that are safe to delete when it needs space. ([Apple: optimize storage space](https://support.apple.com/guide/mac-help/optimize-storage-space-sysp4ee93ca4/mac)) Do not delete folders that you do not recognize.
 
-Mooltu lists [known caches and old installers](features.md#caches-and-old-installers) with their size and what you would lose.
+Mooltu lists [known caches and old installers](features/mac-care.md#clear-caches-and-old-installers) with their size and what you would lose.
 
 ## How do I find large files on a Mac?
 
 Open System Settings > General > Storage and click More Info next to a category such as Documents. Look in your Downloads folder too. Space comes back after you empty the Trash. ([Apple: free up storage space](https://support.apple.com/en-us/102624))
 
-Mooltu shows [large and old files](features.md#large-and-old-files) in a folder you choose and moves the ones you tick to the Trash.
+Mooltu shows [large and old files](features/mac-care.md#find-large-and-old-files) in a folder you choose and moves the ones you tick to the Trash.
 
 ## How do I uninstall an app on a Mac?
 
@@ -459,7 +459,7 @@ Mooltu shows [large and old files](features.md#large-and-old-files) in a folder 
 
 Documents you made with the app stay, and deleting an app does not cancel a subscription. ([Apple: delete or uninstall apps](https://support.apple.com/en-us/102610))
 
-Mooltu shows [an app's files together with the app](features.md#uninstall-an-app), so you can choose which ones go.
+Mooltu shows [an app's files together with the app](features/mac-care.md#uninstall-an-app), so you can choose which ones go.
 
 ## How do I find duplicate files on a Mac?
 
@@ -467,25 +467,25 @@ For photos, open the Photos app and click Duplicates under Utilities. Merged dup
 
 For other files, sort a folder by size in Finder. Files of the same size may still differ, so open them before you remove one.
 
-Mooltu [compares the contents of files](features.md#identical-files) in folders you choose.
+Mooltu [compares the contents of files](features/mac-care.md#find-duplicate-files) in folders you choose.
 
 ## How do I find similar photos on a Mac?
 
 Start with Duplicates in the Photos app, which merges copies in your library. ([Apple: remove duplicate photos](https://support.apple.com/guide/photos/remove-duplicates-pht5a3157c1d/mac)) Shots that only look alike need a look by eye.
 
-Mooltu [groups look-alike pictures](features.md#similar-photos) in folders outside the Photos library.
+Mooltu [groups look-alike pictures](features/mac-care.md#find-similar-photos) in folders outside the Photos library.
 
 ## How do I see what is using memory on a Mac?
 
 Open Activity Monitor and click Memory. The Memory Pressure graph matters most: green means memory is used efficiently, yellow means the Mac might need more, and red means it needs more. ([Apple: check memory in Activity Monitor](https://support.apple.com/guide/activity-monitor/check-if-your-mac-needs-more-ram-actmntr34865/mac))
 
-Mooltu shows [the apps that use the most memory](features.md#what-uses-memory) in one short list.
+Mooltu shows [the apps that use the most memory](features/mac-care.md#see-what-is-using-memory) in one short list.
 
 ## How do I check the battery cycle count on a Mac?
 
 On a Mac laptop, hold Option, open the Apple menu and choose System Information. Select Power and find the cycle count under Battery Information. ([Apple: battery cycle count](https://support.apple.com/en-us/102888))
 
-Mooltu shows [other facts about your Mac](features.md#mac-status), such as free space and the macOS version, in one view.
+Mooltu shows [other facts about your Mac](features/mac-care.md#mac-status), such as free space and the macOS version, in one view.
 
 ## How do I eject a disk on a Mac?
 
@@ -525,13 +525,13 @@ Choose a new name after `--out`, so the original stays. A picture smaller than 1
 
 You can run your own Shortcuts with the `shortcuts run` command. ([Apple: run shortcuts from the command line](https://support.apple.com/guide/shortcuts-mac/run-shortcuts-from-the-command-line-apd455c82f02/mac)) To make a ZIP without Terminal, Control-click the files in Finder and choose Compress. ([Apple: zip files](https://support.apple.com/guide/mac-help/zip-and-unzip-files-and-folders-on-mac-mchlp2528/mac))
 
-Mooltu has a [`mooltu` command for its file tools](features.md#command-line-and-ai-assistants).
+Mooltu has a [`mooltu` command for its file tools](features/automation.md#compress-and-convert-files-from-terminal).
 
 ## Can Claude or Codex compress files on my Mac?
 
 An AI coding assistant that runs on your Mac can often do file jobs with tools that are already installed, and it may ask to install more. Read what it wants to run, ask it to work on copies, and check the results.
 
-Mooltu can [connect Claude, Codex or Cursor to its file tools](features.md#command-line-and-ai-assistants).
+Mooltu can [connect Claude, Codex or Cursor to its file tools](features/automation.md#use-mooltu-from-claude-codex-or-cursor).
 
 [Back to the start](../README.md) · [Which app to use](choose-a-tool.md) · [All answers](answers.md) · [Features](features.md) · [Questions and answers](faq.md)
 

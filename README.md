@@ -4,7 +4,7 @@ Mooltu is a paid Mac menu bar app that gets things ready to send. Mark up a scre
 
 **Not released yet.** These pages describe the first release. [Join the waiting list](https://mooltu.com/) or [see all features](docs/features.md).
 
-Requires macOS 15 or later. You can try it before you buy, and the app is closed source. This repository contains documentation and a table of file size limits.
+Requires Mooltu requires macOS 15 or later. Speech recognition and text correction may require a newer version of macOS. Check compatibility with your Mac and language during the free trial before you buy. You can try it before you buy, and the app is closed source. This repository contains documentation and a table of file size limits.
 
 ## Start here
 
@@ -19,16 +19,16 @@ Requires macOS 15 or later. You can try it before you buy, and the app is closed
 
 | You have | You can |
 |---|---|
-| **Something on the screen** | [Take a screenshot](docs/features.md#screenshot) with arrows, numbered steps and blur, [record it](docs/features.md#screen-recording) with sound, [copy its text](docs/features.md#copy-text-from-the-screen), [make a scrolling screenshot](docs/features.md#scrolling-screenshot), [add your camera](docs/features.md#camera-in-a-recording), [pause a recording](docs/features.md#pause-a-recording), [use a teleprompter](docs/features.md#teleprompter), [pick a color](docs/features.md#pick-a-color) or [read a QR code](docs/features.md#qr-codes) |
-| **A PDF** | [Make it smaller](docs/features.md#compress-pdf) to a level or a size in MB, [merge, split, rotate or delete pages](docs/features.md#pdf-pages), turn it into JPG and back, [make a scan searchable](docs/features.md#text-in-pdfs), [add or remove a password](docs/features.md#pdf-passwords) you know, [turn it into Word](docs/features.md#pdf-to-word), [fill and sign it](docs/features.md#fill-and-sign), [add notes](docs/features.md#text-and-notes), [reorder pages](docs/features.md#page-order), add [page numbers or a watermark](docs/features.md#pdf-extras) |
-| **Photos** | [Convert, resize, compress and rotate](docs/features.md#images), [crop](docs/features.md#crop-a-photo), [mark up](docs/features.md#mark-up-a-photo), [remove the background or the location](docs/features.md#clean-up), [put in a new background](docs/features.md#new-background-and-watermark) |
-| **A video** | [Make it smaller](docs/features.md#compress-video) to a level or a size in MB, [trim it](docs/features.md#trim-a-video), [crop, turn or speed it up](docs/features.md#crop-rotate-and-speed), [join several](docs/features.md#join-videos), [save a frame](docs/features.md#save-a-frame), [turn it into a GIF](docs/features.md#video-to-gif), [remove or save its sound](docs/features.md#sound-of-a-video) |
-| **Speech** | [Turn it into text](docs/features.md#speech-to-text) or [subtitles](docs/features.md#subtitles), [record your voice](docs/features.md#record-your-voice) or [a call](docs/features.md#record-a-call), [dictate](docs/features.md#dictation) |
-| **Files and disks** | [Zip and unzip](docs/features.md#zip-and-unzip), [rename many at once](docs/features.md#rename-files), [see what takes up space](docs/features.md#whats-taking-space), [eject disks](docs/features.md#eject-disks) |
-| **A full or busy Mac** | [Clear caches and old installers](docs/features.md#caches-and-old-installers), [find large and old files](docs/features.md#large-and-old-files), [uninstall an app](docs/features.md#uninstall-an-app), find [identical files](docs/features.md#identical-files) and [similar photos](docs/features.md#similar-photos), [see what uses memory](docs/features.md#what-uses-memory), check [Mac status](docs/features.md#mac-status), [set the volume of each app](docs/features.md#volume-of-each-app) |
-| **Text** | [Find what you copied earlier](docs/features.md#clipboard-history), [paste without formatting](docs/features.md#paste-without-formatting), [translate](docs/features.md#translate), [fix mistakes](docs/features.md#fix-mistakes), [keep texts you paste often](docs/features.md#saved-texts), [read Markdown files](docs/features.md#markdown-reader) |
-| **A long task** | [Keep your Mac awake](docs/features.md#keep-awake) for a set time or until you stop it |
-| **A script or an AI assistant** | [Use the file tools](docs/features.md#command-line-and-ai-assistants) from Terminal, Claude, Codex or Cursor |
+| **Something on the screen** | [Take a screenshot](docs/features/screen.md#take-a-screenshot-and-mark-it-up) with arrows, numbered steps and blur, [record it](docs/features/screen.md#screen-recording-with-sound) with sound, [copy its text](docs/features/screen.md#copy-text-from-the-screen), [make a scrolling screenshot](docs/features/screen.md#scrolling-screenshot), [add your camera](docs/features/screen.md#screen-recording-with-your-camera), [pause a recording](docs/features/screen.md#pause-a-screen-recording), [use a teleprompter](docs/features/screen.md#teleprompter), [pick a color](docs/features/screen.md#pick-a-color-from-the-screen) or [read a QR code](docs/features/screen.md#scan-a-qr-code-on-the-screen) |
+| **A PDF** | [Make it smaller](docs/features/pdf.md#compress-a-pdf) to a level or a size in MB, [merge, split, rotate or delete pages](docs/features/pdf.md#merge-pdf-files), turn it into JPG and back, [make a scan searchable](docs/features/pdf.md#make-a-scanned-pdf-searchable), [add or remove a password](docs/features/pdf.md#password-protect-a-pdf) you know, [turn it into Word](docs/features/pdf.md#pdf-to-word), [fill and sign it](docs/features/pdf.md#fill-and-sign-a-pdf), [add notes](docs/features/pdf.md#add-text-and-notes-to-a-pdf), [reorder pages](docs/features/pdf.md#reorder-pdf-pages), add [page numbers or a watermark](docs/features/pdf.md#add-page-numbers-or-a-watermark-to-a-pdf) |
+| **Photos** | [Convert, resize, compress and rotate](docs/features/photos.md#convert-heic-to-jpg), [crop](docs/features/photos.md#crop-a-photo), [mark up](docs/features/photos.md#mark-up-a-photo), [remove the background or the location](docs/features/photos.md#remove-the-background-from-a-picture), [put in a new background](docs/features/photos.md#new-background-or-watermark-for-a-photo) |
+| **A video** | [Make it smaller](docs/features/video.md#compress-a-video) to a level or a size in MB, [trim it](docs/features/video.md#trim-a-video), [crop, turn or speed it up](docs/features/video.md#crop-rotate-and-speed-up-a-video), [join several](docs/features/video.md#join-videos), [save a frame](docs/features/video.md#save-a-frame-from-a-video), [turn it into a GIF](docs/features/video.md#video-to-gif), [remove or save its sound](docs/features/video.md#remove-sound-from-a-video) |
+| **Speech** | [Turn it into text](docs/features/speech.md#speech-to-text) or [subtitles](docs/features/speech.md#subtitles-from-a-video), [record your voice](docs/features/speech.md#voice-recorder) or [a call](docs/features/speech.md#record-a-call), [dictate](docs/features/speech.md#dictation) |
+| **Files and disks** | [Zip and unzip](docs/features/files.md#zip-files), [rename many at once](docs/features/files.md#rename-many-files-at-once), [see what takes up space](docs/features/mac-care.md#whats-taking-space), [eject disks](docs/features/files.md#eject-disks) |
+| **A full or busy Mac** | [Clear caches and old installers](docs/features/mac-care.md#clear-caches-and-old-installers), [find large and old files](docs/features/mac-care.md#find-large-and-old-files), [uninstall an app](docs/features/mac-care.md#uninstall-an-app), find [identical files](docs/features/mac-care.md#find-duplicate-files) and [similar photos](docs/features/mac-care.md#find-similar-photos), [see what uses memory](docs/features/mac-care.md#see-what-is-using-memory), check [Mac status](docs/features/mac-care.md#mac-status), [set the volume of each app](docs/features/mac-care.md#volume-of-each-app) |
+| **Text** | [Find what you copied earlier](docs/features/text.md#clipboard-history), [paste without formatting](docs/features/text.md#paste-without-formatting), [translate](docs/features/text.md#translate-selected-text), [fix mistakes](docs/features/text.md#fix-mistakes-in-selected-text), [keep texts you paste often](docs/features/text.md#saved-texts), [read Markdown files](docs/features/text.md#markdown-reader) |
+| **A long task** | [Keep your Mac awake](docs/features/mac-care.md#keep-your-mac-awake) for a set time or until you stop it |
+| **A script or an AI assistant** | [Use the file tools](docs/features/automation.md#compress-and-convert-files-from-terminal) from Terminal, Claude, Codex or Cursor |
 
 [All features and their limits](docs/features.md)
 
@@ -44,7 +44,7 @@ Requires macOS 15 or later. You can try it before you buy, and the app is closed
 
 ## Why it is private
 
-The file tools run on your Mac. Your files and clipboard are not uploaded to us, and the app has no analytics. The network is used for the license, update checks and links you open. macOS may download languages for translation. An AI assistant that you connect is a separate service and can receive what it works on. [Privacy and security](docs/privacy-and-security.md)
+The file tools run on your Mac. Your files and clipboard are not uploaded to us, and the app has no analytics. Mooltu uses the network for license checks, updates and optional trial reminders. Links you open may send information to other services, including questions about disk usage. macOS may download language files for translation. An AI assistant that you connect is a separate service and can receive what it works on. [Privacy and security](docs/privacy-and-security.md)
 
 ## Is it for you?
 
@@ -66,7 +66,7 @@ You can try Mooltu before you buy. The site always has the current terms: [price
 
 ## Requirements
 
-macOS 15 or later.
+Mooltu requires macOS 15 or later. Speech recognition and text correction may require a newer version of macOS. Check compatibility with your Mac and language during the free trial before you buy.
 
 ## Wishes and corrections
 
