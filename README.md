@@ -1,12 +1,10 @@
-# Mooltu: screenshots, screen recording and file compression for Mac
+# Mooltu: screenshots, screen recording, PDFs, photos and videos in one Mac app
 
-Mooltu is a Mac menu bar app for people who often explain things on screen or send files that are too large.
+Mooltu is a paid Mac menu bar app that gets things ready to send. Mark up a screenshot, record a demo with sound, or set a target size in MB for a PDF or a video. Crop a photo, unzip an archive or translate a paragraph from the same menu.
 
-Take a screenshot, add arrows or hide private details, and paste it into a message. Record a demo with sound, or set a size limit in MB for a video or PDF. Your original files stay unchanged.
+**Not released yet.** These pages describe the first release. [Join the waiting list](https://mooltu.com/) or [see all features](docs/features.md).
 
-**Mooltu is not released yet.** [Join the waiting list at mooltu.com](https://mooltu.com/).
-
-Requires macOS 15 or later. Mooltu is a paid, closed source app that you can try before you buy. This repository contains documentation and a table of file size limits.
+Requires macOS 15 or later. You can try it before you buy, and the app is closed source. This repository contains documentation and a table of file size limits.
 
 ## Start here
 
@@ -19,21 +17,18 @@ Requires macOS 15 or later. Mooltu is a paid, closed source app that you can try
 
 ## What it can do
 
-| Task | Details | Site page |
-|---|---|---|
-| Open a menu at your pointer | A shortcut, the icon, or a double Command press that you turn on | |
-| Take a screenshot | Arrows, numbered steps and blur | |
-| Screenshot to clipboard | Already compressed | |
-| Record the screen | Mac sound and microphone, smooth pointer, MP4 | [Recording](https://mooltu.com/screen-record-mac-with-audio/) |
-| Compress a video | You can set a limit in MB | [Video](https://mooltu.com/compress-video-mac/) |
-| Make a PDF smaller | You can set a limit in MB | [PDF](https://mooltu.com/compress-pdf-mac/) |
-| Work with PDF pages | Merge, split, delete, PDF to JPG and back | [Combine PDFs](https://mooltu.com/combine-pdf-mac/) |
-| Convert, resize and compress photos | HEIC, PNG and WebP to JPG | [HEIC to JPG](https://mooltu.com/heic-to-jpg-mac/) |
-| Clean up | Remove a photo background or location, copy text from the screen | |
-| Clipboard history | Off until you turn it on | [Clipboard](https://mooltu.com/clipboard-history-mac/) |
-| Paste without formatting | Strips formatting, then you paste | [Clipboard](https://mooltu.com/clipboard-history-mac/) |
-| Keep your Mac awake | For a set time or until you stop it | [Keep awake](https://mooltu.com/keep-mac-awake/) |
-| Read Markdown files | A clean page, read only | |
+| You have | You can |
+|---|---|
+| **Something on the screen** | [Take a screenshot](docs/features.md#screenshot) with arrows, numbered steps and blur, [record it](docs/features.md#screen-recording) with sound, [copy its text](docs/features.md#copy-text-from-the-screen), [make a scrolling screenshot](docs/features.md#scrolling-screenshot), [add your camera](docs/features.md#camera-in-a-recording), [pause a recording](docs/features.md#pause-a-recording), [use a teleprompter](docs/features.md#teleprompter), [pick a color](docs/features.md#pick-a-color) or [read a QR code](docs/features.md#qr-codes) |
+| **A PDF** | [Make it smaller](docs/features.md#compress-pdf) to a level or a size in MB, [merge, split, rotate or delete pages](docs/features.md#pdf-pages), turn it into JPG and back, [make a scan searchable](docs/features.md#text-in-pdfs), [add or remove a password](docs/features.md#pdf-passwords) you know, [turn it into Word](docs/features.md#pdf-to-word), [fill and sign it](docs/features.md#fill-and-sign), [add notes](docs/features.md#text-and-notes), [reorder pages](docs/features.md#page-order), add [page numbers or a watermark](docs/features.md#pdf-extras) |
+| **Photos** | [Convert, resize, compress and rotate](docs/features.md#images), [crop](docs/features.md#crop-a-photo), [mark up](docs/features.md#mark-up-a-photo), [remove the background or the location](docs/features.md#clean-up), [put in a new background](docs/features.md#new-background-and-watermark) |
+| **A video** | [Make it smaller](docs/features.md#compress-video) to a level or a size in MB, [trim it](docs/features.md#trim-a-video), [crop, turn or speed it up](docs/features.md#crop-rotate-and-speed), [join several](docs/features.md#join-videos), [save a frame](docs/features.md#save-a-frame), [turn it into a GIF](docs/features.md#video-to-gif), [remove or save its sound](docs/features.md#sound-of-a-video) |
+| **Speech** | [Turn it into text](docs/features.md#speech-to-text) or [subtitles](docs/features.md#subtitles), [record your voice](docs/features.md#record-your-voice) or [a call](docs/features.md#record-a-call), [dictate](docs/features.md#dictation) |
+| **Files and disks** | [Zip and unzip](docs/features.md#zip-and-unzip), [rename many at once](docs/features.md#rename-files), [see what takes up space](docs/features.md#whats-taking-space), [eject disks](docs/features.md#eject-disks) |
+| **A full or busy Mac** | [Clear caches and old installers](docs/features.md#caches-and-old-installers), [find large and old files](docs/features.md#large-and-old-files), [uninstall an app](docs/features.md#uninstall-an-app), find [identical files](docs/features.md#identical-files) and [similar photos](docs/features.md#similar-photos), [see what uses memory](docs/features.md#what-uses-memory), check [Mac status](docs/features.md#mac-status), [set the volume of each app](docs/features.md#volume-of-each-app) |
+| **Text** | [Find what you copied earlier](docs/features.md#clipboard-history), [paste without formatting](docs/features.md#paste-without-formatting), [translate](docs/features.md#translate), [fix mistakes](docs/features.md#fix-mistakes), [keep texts you paste often](docs/features.md#saved-texts), [read Markdown files](docs/features.md#markdown-reader) |
+| **A long task** | [Keep your Mac awake](docs/features.md#keep-awake) for a set time or until you stop it |
+| **A script or an AI assistant** | [Use the file tools](docs/features.md#command-line-and-ai-assistants) from Terminal, Claude, Codex or Cursor |
 
 [All features and their limits](docs/features.md)
 
@@ -42,13 +37,14 @@ Requires macOS 15 or later. Mooltu is a paid, closed source app that you can try
 - You open a menu at your pointer and pick the job.
 - Mooltu processes your files on your Mac.
 - A file tool saves its result next to the original, under a new name.
-- The original file is not changed, and an existing file is not overwritten.
+- The original file is not changed, and an existing file is not overwritten. Only the rename tool changes the file itself, and only its name.
+- The storage tools move only what you tick to the Trash, when you press the button.
 - You see the size before and after.
 - If compression does not pay off, or the size you ask for is out of reach, nothing is saved and you are told.
 
 ## Why it is private
 
-The file tools run on your Mac. Your files and clipboard are not uploaded to us, and the app has no analytics. The network is used for the license, update checks and links you open. [Privacy and security](docs/privacy-and-security.md)
+The file tools run on your Mac. Your files and clipboard are not uploaded to us, and the app has no analytics. The network is used for the license, update checks and links you open. macOS may download languages for translation. An AI assistant that you connect is a separate service and can receive what it works on. [Privacy and security](docs/privacy-and-security.md)
 
 ## Is it for you?
 
@@ -67,8 +63,6 @@ You can try Mooltu before you buy. The site always has the current terms: [price
 - Some files cannot reach the size you ask for. Mooltu tells you and saves no copy.
 - You send the files yourself: Mooltu does not upload or share them for you.
 - Mooltu is made only for Mac.
-
-These pages describe the app before its release, as of December 2026. The current list of features is on [mooltu.com](https://mooltu.com/).
 
 ## Requirements
 

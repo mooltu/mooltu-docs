@@ -34,7 +34,7 @@ Use the Mac screenshot shortcuts for a quick capture, or choose a screenshot app
 
 - **Free on your Mac.** Press Shift-Command-4 and select an area. Hold Control as well to copy the screenshot to the clipboard. [Apple's screenshot guide](https://support.apple.com/en-us/102646)
 - **Dedicated app.** [Shottr](https://shottr.cc/kb/scrollingcapture) can capture a long web page or conversation as one tall image.
-- **When Mooltu fits.** You often explain something with arrows, numbered steps or blur, then paste the screenshot into a message. You can also send a compressed screenshot straight to the clipboard.
+- **When Mooltu fits.** You often explain something with arrows, numbered steps or blur, then paste the screenshot into a message. You can also send a compressed screenshot straight to the clipboard, or make one tall picture of a long chat or page by scrolling it yourself.
 
 ## Which app should I use to record my Mac screen with sound?
 
@@ -43,7 +43,7 @@ Use the built-in recorder for a simple recording, and choose a recording app bas
 - **Free on your Mac.** Press Shift-Command-5 and choose a microphone under Options. On macOS 27 or later, you can also choose Include System Audio. [Apple's recording guide](https://support.apple.com/en-us/102618)
 - **For control over sound.** [OBS Studio](https://obsproject.com/kb/macos-desktop-audio-capture-guide) can record sound from a specific app on supported versions of macOS.
 - **For product demos.** [Screen Studio](https://screen.studio/) offers automatic zooms. [CleanShot X](https://cleanshot.com/) can include your camera and share a recording by link.
-- **When Mooltu fits.** You want to record a window or part of the screen, include Mac sound and your voice, make the pointer easier to follow and save an MP4.
+- **When Mooltu fits.** You want to record a window or part of the screen, include Mac sound and your voice, make the pointer easier to follow and save an MP4. You can also add your camera, pause and continue, and read your lines from a teleprompter.
 
 ## Which app should I use to combine or split PDFs?
 
@@ -51,7 +51,7 @@ Use Finder to combine files and Preview to move individual pages.
 
 - **Free on your Mac.** [Finder](https://support.apple.com/guide/mac-help/combine-files-into-a-pdf-mchl21ac2368/mac) can create a PDF from selected files. [Preview](https://support.apple.com/guide/preview/add-delete-or-move-pdf-pages-prvw11793/mac) lets you move, remove and extract pages.
 - **Dedicated app.** [PDFsam Basic](https://pdfsam.org/pdfsam-basic/) can combine selected page ranges from different files and split a PDF by bookmarks.
-- **When Mooltu fits.** You need to join documents, remove pages by number, split a file into parts or save each page as a JPG. You can also compress the finished PDF.
+- **When Mooltu fits.** You need to join documents, reorder, remove or rotate pages, split a file into parts or save each page as a JPG. You can also compress the finished PDF, add a password to it or make a scan searchable. For paperwork, you can fill and sign a form, add notes or save a simple PDF as a Word file.
 
 ## Which app should I use to prepare photos for a website?
 
@@ -59,7 +59,7 @@ Use Preview or Finder when you need a different image format or smaller dimensio
 
 - **Free on your Mac.** [Finder](https://support.apple.com/guide/mac-help/mchl97ff9142/mac) can convert HEIC photos to JPEG. [Preview](https://support.apple.com/guide/preview/resize-rotate-or-flip-an-image-prvw2015/mac) can resize several images together.
 - **Dedicated app.** [ImageOptim](https://imageoptim.com/mac) can reduce image file sizes and remove camera information, including GPS data. Work on copies if you want to keep the original files unchanged.
-- **When Mooltu fits.** You have several HEIC, PNG or WebP files to turn into JPGs, or you want to compress or resize photos, remove a background or remove location data.
+- **When Mooltu fits.** You have several HEIC, PNG or WebP files to turn into JPGs, or you want to compress, resize, crop, rotate or mark up photos, remove a background or remove location data.
 
 A JPG can be larger than the HEIC it came from. Changing the format alone may not solve an upload problem.
 
@@ -101,6 +101,8 @@ For example, you might:
 - Record a product demo, trim the ends and make a smaller copy for email.
 - Join several documents, check their size and try to fit the result under an upload limit.
 - Convert a group of photos to JPG and remove their location before sharing them.
+- Make a scanned form searchable, add a password to it and zip it with the other files.
+- Trim a screen video and turn it into a GIF for a chat.
 
 If you only do one of these jobs occasionally, the tools on your Mac may be enough.
 

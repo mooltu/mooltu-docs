@@ -29,7 +29,7 @@ More: [record the screen with sound](https://mooltu.com/screen-record-mac-with-a
 ## A website will not take my iPhone photos
 
 **In the way:** the photos are HEIC and the site asks for JPG.
-**Steps:** select the photos, choose "Convert to JPG".
+**Steps:** select the photos and choose the conversion to JPG.
 **Result:** JPG copies next to the originals.
 **Limit:** a JPG often takes more space. The location stays in the copy unless you remove it.
 More: [HEIC to JPG](https://mooltu.com/heic-to-jpg-mac/)
@@ -45,7 +45,7 @@ More: [combine PDF files](https://mooltu.com/combine-pdf-mac/)
 ## My screenshot shows something private
 
 **In the way:** an email address or an amount is visible, and you still need to send the picture.
-**Steps:** take the screenshot, press B for blur, drag over the private part, close the editor.
+**Steps:** take the screenshot, press B for blur, drag over the private part, close the editor. For a photo you already have, choose "Mark Up Photo" and send the new copy.
 **Result:** the blurred picture is on your clipboard, ready to paste.
 **Limit:** you choose what to hide. Look at the whole picture before you send it.
 More: [mooltu.com](https://mooltu.com/)
@@ -53,7 +53,7 @@ More: [mooltu.com](https://mooltu.com/)
 ## I need the text from a picture or a video frame
 
 **In the way:** the words are on screen but cannot be selected.
-**Steps:** choose "Copy text from screen" and drag over the words.
+**Steps:** choose "Copy text from screen" and drag over the words. For a photo file or a PDF you already have, select it and choose "Copy Text from Photo" or "Copy Text from PDF".
 **Result:** the text is on your clipboard.
 **Limit:** small or blurry letters can be read wrong, so check the result.
 More: [mooltu.com](https://mooltu.com/)
@@ -77,7 +77,7 @@ More: [clipboard history](https://mooltu.com/clipboard-history-mac/)
 ## I want to post a photo without saying where I took it
 
 **In the way:** the file can carry the place where it was taken.
-**Steps:** select the photo, choose "Remove location".
+**Steps:** select the photo and choose the action that removes the location.
 **Result:** a copy without the place. The picture itself looks the same.
 **Limit:** it does not hide what is visible in the picture, such as a street sign.
 More: [mooltu.com](https://mooltu.com/)

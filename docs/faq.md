@@ -1,6 +1,6 @@
 # What is Mooltu?
 
-Mooltu is a paid Mac menu bar app for screenshots, screen recording, PDF and video compression, photo conversion and clipboard history. It is not released yet.
+Mooltu is a paid Mac menu bar app for screenshots, screen recording, PDF and video compression, everyday file, photo and video jobs, and clipboard history. It is not released yet.
 
 ## Can I download Mooltu now?
 
@@ -74,11 +74,11 @@ Keep the original if you need those details.
 
 ## What happens to my original file in Mooltu?
 
-Mooltu does not change your original file; its file tools save the result next to it under a new name.
+Mooltu does not change your original file; its file tools save the result next to it under a new name. The exception is Rename Files: it changes the name of the file, not what is inside. The storage tools are different: they move what you tick to the Trash when you press the button.
 
 ## Which permissions does Mooltu ask for?
 
-Mooltu asks only for the macOS permissions a tool needs, such as screen recording, the microphone or access to files. The full table is in [privacy and security](privacy-and-security.md).
+Mooltu asks only for the macOS permissions a tool needs, such as screen recording, the microphone, the camera, access to files or, for Translate, Dictation and Fix mistakes, Accessibility. The full table is in [privacy and security](privacy-and-security.md).
 
 ## Can I use Mooltu without giving it access to my screen?
 
@@ -91,6 +91,12 @@ Screen access is needed for tasks that capture what you see. For screenshots and
 Mooltu uses Input Monitoring for the optional double press of Command that opens its menu.
 
 You can leave this option off and use the menu bar icon or keyboard shortcut instead.
+
+## Why does Mooltu ask for Accessibility?
+
+Mooltu uses Accessibility for Translate: to read the text you selected, to put the translation in its place and to notice Command-C pressed twice. Dictation and Fix mistakes use it to put text where you type.
+
+Without it, copy the text yourself and Mooltu translates what you copied.
 
 ## Does Mooltu save passwords in clipboard history?
 
@@ -106,31 +112,31 @@ Turning history on today cannot bring back something you copied yesterday.
 
 ## Does Mooltu paste text into other apps automatically?
 
-Mooltu puts the selected item on your clipboard and lets you paste it yourself.
+From clipboard history, no: Mooltu puts the selected item on your clipboard and lets you paste it yourself.
 
-Press Command-V when you are ready. The same applies when you remove formatting from copied text.
+Press Command-V when you are ready. The same applies when you remove formatting from copied text. Translate is different: when you press Return on a translation, Mooltu puts it in place of the text you selected, if the app allows it.
 
 ## Are my files uploaded by Mooltu?
 
-No, Mooltu does not upload your files or clipboard to us, and the app has no analytics. See [privacy and security](privacy-and-security.md) and the [privacy policy](https://mooltu.com/privacy/).
+No, Mooltu does not upload your files or clipboard to us, and the app has no analytics. An AI assistant that you connect yourself is a separate service and can receive what it works on. See [privacy and security](privacy-and-security.md) and the [privacy policy](https://mooltu.com/privacy/).
 
 ## Can I use Mooltu without uploading a private document?
 
 Mooltu processes documents on your Mac without uploading them to our servers.
 
-A folder that syncs with a cloud service may still upload the original and the new copy. Choose a local folder if you need to avoid that.
+A folder that syncs with a cloud service may still upload the original and the new copy. Choose a local folder if you need to avoid that. Do not give a private document to an AI assistant unless you accept its maker's terms.
 
 ## Does Mooltu need an internet connection?
 
-Mooltu processes files locally, but it uses the internet for license checks and updates.
+Mooltu processes files locally, but it uses the internet for license checks and updates. Translate may also need macOS to download languages from Apple once.
 
 You can also open web pages from the app. See [privacy and security](privacy-and-security.md) for details and [the website](https://mooltu.com/pricing/) for current terms.
 
 ## Does removing a photo background also remove its location?
 
-Removing a photo background can leave location data in the new image.
+Yes. The location tags of the photo are not copied to the new PNG.
 
-Use Remove location separately and check the final copy before you share it.
+Look at the picture itself before you share it: a sign or a building can still show where it was taken.
 
 ## What happens to a screen recording after I export it?
 
