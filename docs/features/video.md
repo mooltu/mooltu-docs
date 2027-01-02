@@ -16,7 +16,7 @@ The clip is too big for email or a chat. Type the limit and get an MP4 that fits
 
 **How it works**
 
-1. Select a video and choose "Compress video".
+1. Select a video and choose "Compress Video".
 2. Pick a level or type a size limit.
 3. Watch the copy before you send it.
 

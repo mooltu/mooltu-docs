@@ -17,7 +17,7 @@ You have a file and a job, and you do not want to hunt through apps.
 **How it works**
 
 1. Press Control-Option-Command-Space or click the menu bar icon. A double press of Command can be turned on too.
-2. Give it files: drop them on the icon, use "Open in Mooltu" in Finder's Services menu, pick the Finder selection or "Choose files…".
+2. Give it files: drop them on the icon, use "Open in Mooltu" in Finder's Services menu, pick the Finder selection or "Choose Files…".
 3. Type, choose, press Return.
 
 **Instead of:** Finder's Quick Actions are free and enough if you only join PDFs or rotate a picture.

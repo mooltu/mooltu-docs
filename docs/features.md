@@ -26,7 +26,7 @@ Every feature has its own section: what it gives you, how it works, the free or 
 | Images: [to JPG](features/photos.md#convert-heic-to-jpg), [to PNG or HEIC](features/photos.md#convert-a-photo-to-png-or-heic), [compress](features/photos.md#compress-a-photo), [resize](features/photos.md#resize-a-photo), [rotate](features/photos.md#rotate-a-photo), [copy text](features/photos.md#copy-text-from-a-photo) | Change many photos at once |
 | [Crop](features/photos.md#crop-a-photo) and [mark up a photo](features/photos.md#mark-up-a-photo) | A new copy, the original stays |
 | Clean up: [background](features/photos.md#remove-the-background-from-a-picture) and [location](features/photos.md#remove-location-from-a-photo) | Cut out a subject, drop the place |
-| [Compress video](features/video.md#compress-a-video) | To a level or to a size in MB |
+| [Compress Video](features/video.md#compress-a-video) | To a level or to a size in MB |
 | [Trim a video](features/video.md#trim-a-video), [GIF](features/video.md#video-to-gif), [remove sound](features/video.md#remove-sound-from-a-video) and [save audio](features/video.md#extract-audio-from-a-video) | Cut, turn into a GIF, remove or save the sound |
 | [Crop, rotate and speed](features/video.md#crop-rotate-and-speed-up-a-video), [join videos](features/video.md#join-videos) and [save a frame](features/video.md#save-a-frame-from-a-video) | Simple edits without a video editor |
 | [Speech to text](features/speech.md#speech-to-text) and [subtitles](features/speech.md#subtitles-from-a-video) | A transcript or an SRT file from a recording |

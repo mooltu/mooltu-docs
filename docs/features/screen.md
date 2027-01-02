@@ -80,7 +80,7 @@ A demo or a bug is easier to show than to describe. Record it with your voice an
 
 **How it works**
 
-1. Choose "Record screen" and pick what to record.
+1. Choose "Record Screen" and pick what to record.
 2. Click the menu bar icon to stop.
 3. Trim, then save as MP4 at 1080p or full size.
 
@@ -102,7 +102,7 @@ A demo feels more personal when people see who is talking. Your face goes into t
 
 **How it works**
 
-1. Choose "Record screen".
+1. Choose "Record Screen".
 2. Turn on your camera.
 3. Record, stop and save the video.
 
@@ -162,7 +162,7 @@ The words are right there, but you cannot select them: a slide in a call, an err
 
 **How it works**
 
-1. Choose "Copy text from screen".
+1. Choose "Copy Text from Screen".
 2. Drag over the words.
 3. Paste with Command-V.
 

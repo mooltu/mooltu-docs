@@ -147,7 +147,7 @@ Receipts and photos of paper have to go into one document.
 **How it works**
 
 1. Select the pictures in order.
-2. Choose "Combine images into PDF".
+2. Choose "Combine Photos into PDF".
 3. Compress the result if it has to be smaller.
 
 **Instead of:** Finder's Quick Actions > Create PDF is free and enough if you only need the pictures in one file.

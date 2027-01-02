@@ -10,6 +10,7 @@ We make Mooltu, so read this page with that in mind. Facts about other apps come
 |---|---|---|
 | To edit the text inside a PDF or build forms | [Adobe Acrobat](#adobe-acrobat) | you shrink, merge, fill and sign PDFs |
 | A link to your screenshot or recording | [CleanShot X](#cleanshot-x) | your next step is a PDF, a video or a photo file |
+| Files that get smaller by themselves as you copy and save | [Clop](#clop) | you also take screenshots and merge PDFs |
 | An unusual file format, from any computer | [CloudConvert](#cloudconvert) | you convert common photos and PDF pages on your Mac |
 | A very wide all-in-one app you can use today | [Deft](#deft) | you want to type the size a PDF has to fit |
 | Files, music and messages at the notch | [Droppy](#droppy) | you work with PDF pages and want a plain menu |
@@ -17,6 +18,9 @@ We make Mooltu, so read this page with that in mind. Facts about other apps come
 | PDF to Excel or PowerPoint | [iLovePDF](#ilovepdf) | you do a few PDF jobs often, without a browser |
 | Comments on a video and a list of viewers | [Loom](#loom) | you want the recording as a file |
 | Only a clipboard history | [Maccy](#maccy) | the history is one of several things you miss |
+| To change the text and images inside a PDF, also on iPhone | [PDF Expert](#pdf-expert) | you merge, shrink, fill and sign PDFs |
+| Many video, audio and photo formats | [Permute](#permute) | the file is a PDF that has to fit a limit |
+| To run your Mac from the keyboard | [Raycast](#raycast) | you work on the file in your hand |
 | Demos with automatic zoom, shared by link | [Screen Studio](#screen-studio) | you want a clear demo to send as a file |
 | A screen ruler next to your screenshots | [Shottr](#shottr) | you also record the screen and shrink files |
 | PDF tools on a Windows PC or a borrowed computer | [Smallpdf](#smallpdf) | you would rather not upload the papers |
@@ -42,6 +46,16 @@ Mooltu also takes area, window and scrolling screenshots and records the screen,
 Choose CleanShot X if a link is how you share. Choose Mooltu if a screenshot is often followed by other file work.
 
 [Full comparison with CleanShot X](https://mooltu.com/compare/cleanshot-x/)
+
+## Clop
+
+Clop makes files smaller without being asked. Copy an image and it shrinks it, in the free version too, and it can watch for new files. It can also fit a PDF, a video, an image or a sound file under a size, and it writes WebP, AVIF and JPEG XL.
+
+Mooltu starts earlier and does more with the pages. You take the screenshot, add arrows and blur, or record the screen, and you can merge, split and delete PDF pages before you set a limit in MB. It writes a new file next to the original. Clop's page says a dropped image or video is optimised in place, with the original moved to a backup folder.
+
+Choose Clop if you only want smaller files, with no thought given to it. Choose Mooltu if you would otherwise need a screenshot app, a recorder and a PDF tool as well.
+
+[Full comparison with Clop](https://mooltu.com/compare/clop/)
 
 ## CloudConvert
 
@@ -112,6 +126,36 @@ Mooltu has a clipboard history too. It is off until you turn it on, keeps text, 
 Choose Maccy if the clipboard is all you need: there is no reason to pay for that. Choose Mooltu if you would otherwise install a history app, a screenshot app and a compressor. Use one history at a time.
 
 [Full comparison with Maccy](https://mooltu.com/compare/maccy/)
+
+## PDF Expert
+
+PDF Expert works inside the document. You can fix a typo, swap a logo, redact, and convert to Word, Excel or PowerPoint. Its plans also cover iPhone and iPad.
+
+Mooltu does the jobs around the text. You type the limit in MB, and if the PDF cannot get there, you are told. You can also merge and split PDFs, fill them in and sign them. Mooltu does not edit the text of a PDF.
+
+Choose PDF Expert if you rewrite documents. Choose Mooltu if you mostly get them ready to send.
+
+[Full comparison with PDF Expert](https://mooltu.com/compare/pdf-expert/)
+
+## Permute
+
+Permute is a strong converter. It reads and writes many video, audio and image formats, handles chapters, subtitles and audio tracks, and can aim for a target size for video and images.
+
+Mooltu converts fewer formats, and for video it writes MP4. What it adds is a size limit for PDFs, screenshots with arrows and blur, and screen recording with sound. Permute's pages did not list those when we checked. The current Permute needs Apple silicon.
+
+Choose Permute for a media library in mixed formats. Choose Mooltu if you send documents and short videos to other people.
+
+[Full comparison with Permute](https://mooltu.com/compare/permute/)
+
+## Raycast
+
+Raycast is a launcher. It opens apps and files, moves windows, keeps snippets, and takes extensions from its Store. Much of it is free for personal use, including a clipboard history.
+
+Mooltu is a menu for files and the screen. It fits a PDF, a video or a photo under a limit in MB, merges PDF pages, takes screenshots and records the screen. It does not open apps or move windows, and it has no extensions.
+
+Choose Raycast to run your Mac from the keyboard. Choose Mooltu for the file in your hand. The two work side by side: if Raycast keeps your clipboard history, leave ours off.
+
+[Full comparison with Raycast](https://mooltu.com/compare/raycast/)
 
 ## Screen Studio
 

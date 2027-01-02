@@ -175,7 +175,7 @@ A long download or an upload should not stop because the Mac dozed off.
 
 **How it works**
 
-1. Choose "Keep awake".
+1. Choose "Keep Mac Awake".
 2. Pick a time.
 3. Stop early if you like.
 

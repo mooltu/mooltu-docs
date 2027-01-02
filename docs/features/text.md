@@ -16,7 +16,7 @@ You copied something an hour ago, then copied something else.
 
 **How it works**
 
-1. Open "Clipboard history" and choose "Turn on".
+1. Open "Clipboard History" and choose "Turn on".
 2. Search, then press Return on an item.
 3. Paste with Command-V.
 
@@ -39,7 +39,7 @@ Text from a web page arrives with its fonts and colors into your email.
 **How it works**
 
 1. Copy the text.
-2. Choose "Remove formatting" or press Control-Option-Command-V.
+2. Choose "Remove Formatting" or press Control-Option-Command-V.
 3. Paste with Command-V.
 
 **Instead of:** Option-Shift-Command-V, Paste and Match Style, is free and enough in apps that offer it.

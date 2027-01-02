@@ -13,7 +13,7 @@ More: [compress a PDF on a Mac](https://mooltu.com/compress-pdf-mac/)
 ## My video is too big to attach to an email
 
 **In the way:** you do not know which resolution will give a file small enough.
-**Steps:** select the video, choose "Compress video", then pick the email size or type your own limit.
+**Steps:** select the video, choose "Compress Video", then pick the email size or type your own limit.
 **Result:** an MP4 next to the original, if it can meet the limit.
 **Limit:** the picture can lose detail, and a long video may not fit at all. A link is then the better way.
 More: [send a large video by email](https://mooltu.com/send-large-video-by-email-mac/)
@@ -21,7 +21,7 @@ More: [send a large video by email](https://mooltu.com/send-large-video-by-email
 ## I need to show a colleague how to do something
 
 **In the way:** typing the steps takes long, and a shaky pointer is hard to follow.
-**Steps:** choose "Record screen", pick a window or area, turn on the microphone, click the menu bar icon to stop, then trim the ends.
+**Steps:** choose "Record Screen", pick a window or area, turn on the microphone, click the menu bar icon to stop, then trim the ends.
 **Result:** an MP4 with your voice, the Mac's sound if you want it, and a smooth pointer.
 **Limit:** you send the file yourself.
 More: [record the screen with sound](https://mooltu.com/screen-record-mac-with-audio/)
@@ -53,7 +53,7 @@ More: [mooltu.com](https://mooltu.com/)
 ## I need the text from a picture or a video frame
 
 **In the way:** the words are on screen but cannot be selected.
-**Steps:** choose "Copy text from screen" and drag over the words. For a photo file or a PDF you already have, select it and choose "Copy Text from Photo" or "Copy Text from PDF".
+**Steps:** choose "Copy Text from Screen" and drag over the words. For a photo file or a PDF you already have, select it and choose "Copy Text from Photo" or "Copy Text from PDF".
 **Result:** the text is on your clipboard.
 **Limit:** small or blurry letters can be read wrong, so check the result.
 More: [mooltu.com](https://mooltu.com/)
@@ -61,7 +61,7 @@ More: [mooltu.com](https://mooltu.com/)
 ## My Mac falls asleep during a long call or download
 
 **In the way:** you do not want to change your sleep settings for one evening.
-**Steps:** choose "Keep awake", then one hour, two hours or until you turn it off.
+**Steps:** choose "Keep Mac Awake", then one hour, two hours or until you turn it off.
 **Result:** the Mac and the display stay awake, and normal sleep returns afterwards.
 **Limit:** closing the lid, the Sleep command and an empty battery still put the Mac to sleep.
 More: [keep a Mac awake](https://mooltu.com/keep-mac-awake/)
@@ -69,7 +69,7 @@ More: [keep a Mac awake](https://mooltu.com/keep-mac-awake/)
 ## I copied something an hour ago and then copied something else
 
 **In the way:** an older macOS remembers only the last item.
-**Steps:** open "Clipboard history", search, press Return, then paste with Command-V.
+**Steps:** open "Clipboard History", search, press Return, then paste with Command-V.
 **Result:** the earlier item is back on your clipboard.
 **Limit:** this works only for things copied after you turned the history on.
 More: [clipboard history](https://mooltu.com/clipboard-history-mac/)
